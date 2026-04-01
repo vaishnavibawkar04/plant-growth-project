@@ -1,0 +1,283 @@
+crop,stage,temperature,water,fertilizer,pesticide,soil,duration,image_path
+
+Chilli,Seed,22-28°C,Low,Organic Compost,Neem Oil,Loamy Soil,7-10 days
+Chilli,Germination,22-30°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Chilli,Vegetative,25-32°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,30-40 days
+Chilli,Flowering,25-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Chilli,Harvesting,20-28°C,Low,Organic Compost,Neem Oil,Loamy Soil,60-90 days
+
+Carrot,Seed,10-20°C,Low,Organic Compost,Trichoderma,Sandy Loam Soil,7-12 days
+Carrot,Germination,12-22°C,Moderate,Phosphorus Fertilizer,Neem Oil,Sandy Loam Soil,10-15 days
+Carrot,Vegetative,15-25°C,Moderate,NPK Fertilizer,Chlorpyrifos,Sandy Loam Soil,30-50 days
+Carrot,Flowering,18-24°C,Low,Potassium Fertilizer,Neem Oil,Sandy Loam Soil,15-25 days
+Carrot,Harvesting,15-22°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,70-120 days
+
+Tomato,Seed,20-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,5-10 days
+Tomato,Germination,22-28°C,Moderate,Nitrogen Fertilizer,Trichoderma,Loamy Soil,10-14 days
+Tomato,Vegetative,24-32°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,25-40 days
+Tomato,Flowering,22-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Tomato,Harvesting,20-28°C,Low,Organic Compost,Neem Oil,Loamy Soil,60-90 days
+
+Potato,Seed,15-20°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,7-15 days
+Potato,Germination,18-25°C,Moderate,Phosphorus Fertilizer,Chlorpyrifos,Sandy Loam Soil,15-20 days
+Potato,Vegetative,20-30°C,Moderate,NPK Fertilizer,Imidacloprid,Sandy Loam Soil,30-45 days
+Potato,Flowering,18-25°C,Moderate,Potassium Fertilizer,Neem Oil,Sandy Loam Soil,20-25 days
+Potato,Harvesting,15-22°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,90-120 days
+
+Onion,Seed,13-24°C,Low,Organic Compost,Trichoderma,Loamy Soil,7-10 days
+Onion,Germination,15-25°C,Moderate,Phosphorus Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Onion,Vegetative,18-30°C,Moderate,Nitrogen Fertilizer,Imidacloprid,Loamy Soil,30-50 days
+Onion,Flowering,20-28°C,Low,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Onion,Harvesting,18-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-120 days
+
+Garlic,Seed,12-20°C,Low,Organic Compost,Trichoderma,Loamy Soil,7-14 days
+Garlic,Germination,15-22°C,Moderate,Phosphorus Fertilizer,Neem Oil,Loamy Soil,10-18 days
+Garlic,Vegetative,18-28°C,Moderate,Nitrogen Fertilizer,Imidacloprid,Loamy Soil,30-45 days
+Garlic,Flowering,18-25°C,Low,Potassium Fertilizer,Neem Oil,Loamy Soil,20-30 days
+Garlic,Harvesting,15-22°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-140 days
+
+Spinach,Seed,10-20°C,Low,Organic Compost,Neem Oil,Loamy Soil,5-8 days
+Spinach,Germination,12-22°C,Moderate,Nitrogen Fertilizer,Trichoderma,Loamy Soil,8-12 days
+Spinach,Vegetative,15-25°C,High,Nitrogen Fertilizer,Neem Oil,Loamy Soil,20-30 days
+Spinach,Flowering,18-24°C,Moderate,Organic Compost,Neem Oil,Loamy Soil,15-20 days
+Spinach,Harvesting,15-22°C,Low,Organic Compost,Neem Oil,Loamy Soil,30-45 days
+
+Cabbage,Seed,15-20°C,Low,Organic Compost,Trichoderma,Clay Loam Soil,7-10 days
+Cabbage,Germination,18-22°C,Moderate,Phosphorus Fertilizer,Neem Oil,Clay Loam Soil,10-15 days
+Cabbage,Vegetative,18-25°C,High,Nitrogen Fertilizer,Imidacloprid,Clay Loam Soil,30-45 days
+Cabbage,Flowering,20-24°C,Moderate,Potassium Fertilizer,Spinosad,Clay Loam Soil,20-30 days
+Cabbage,Harvesting,15-22°C,Low,Organic Compost,Neem Oil,Clay Loam Soil,70-120 days
+
+Cauliflower,Seed,15-20°C,Low,Organic Compost,Trichoderma,Clay Loam Soil,7-10 days
+Cauliflower,Germination,18-22°C,Moderate,Phosphorus Fertilizer,Neem Oil,Clay Loam Soil,10-15 days
+Cauliflower,Vegetative,18-25°C,High,Nitrogen Fertilizer,Imidacloprid,Clay Loam Soil,30-45 days
+Cauliflower,Flowering,15-20°C,Moderate,Potassium Fertilizer,Spinosad,Clay Loam Soil,20-30 days
+Cauliflower,Harvesting,15-20°C,Low,Organic Compost,Neem Oil,Clay Loam Soil,90-140 days
+
+Brinjal,Seed,20-28°C,Low,Organic Compost,Neem Oil,Loamy Soil,7-10 days
+Brinjal,Germination,22-30°C,Moderate,Nitrogen Fertilizer,Trichoderma,Loamy Soil,10-15 days
+Brinjal,Vegetative,25-32°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,30-50 days
+Brinjal,Flowering,25-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Brinjal,Harvesting,20-28°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-120 days
+
+Capsicum,Seed,18-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,7-10 days
+Capsicum,Germination,20-28°C,Moderate,Nitrogen Fertilizer,Trichoderma,Loamy Soil,10-15 days
+Capsicum,Vegetative,22-30°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,30-40 days
+Capsicum,Flowering,20-28°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-25 days
+Capsicum,Harvesting,18-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,60-90 days
+
+Cucumber,Seed,20-30°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,5-8 days
+Cucumber,Germination,22-32°C,Moderate,Nitrogen Fertilizer,Trichoderma,Sandy Loam Soil,8-12 days
+Cucumber,Vegetative,25-35°C,High,NPK Fertilizer,Imidacloprid,Sandy Loam Soil,20-30 days
+Cucumber,Flowering,24-30°C,Moderate,Potassium Fertilizer,Spinosad,Sandy Loam Soil,15-25 days
+Cucumber,Harvesting,22-30°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,50-70 days
+
+Pumpkin,Seed,22-30°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,5-10 days
+Pumpkin,Germination,24-32°C,Moderate,Nitrogen Fertilizer,Trichoderma,Sandy Loam Soil,10-15 days
+Pumpkin,Vegetative,25-35°C,High,NPK Fertilizer,Imidacloprid,Sandy Loam Soil,30-45 days
+Pumpkin,Flowering,24-30°C,Moderate,Potassium Fertilizer,Spinosad,Sandy Loam Soil,20-30 days
+Pumpkin,Harvesting,22-30°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,90-120 days
+
+Radish,Seed,10-20°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,4-8 days
+Radish,Germination,12-22°C,Moderate,Phosphorus Fertilizer,Trichoderma,Sandy Loam Soil,8-12 days
+Radish,Vegetative,15-25°C,Moderate,NPK Fertilizer,Imidacloprid,Sandy Loam Soil,15-25 days
+Radish,Flowering,18-24°C,Low,Potassium Fertilizer,Neem Oil,Sandy Loam Soil,10-15 days
+Radish,Harvesting,15-22°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,30-50 days
+
+Beetroot,Seed,15-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,5-10 days
+Beetroot,Germination,18-28°C,Moderate,Phosphorus Fertilizer,Trichoderma,Loamy Soil,10-15 days
+Beetroot,Vegetative,20-30°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,30-40 days
+Beetroot,Flowering,20-25°C,Low,Potassium Fertilizer,Neem Oil,Loamy Soil,15-20 days
+Beetroot,Harvesting,18-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,60-90 days
+
+Corn,Seed,18-25°C,Low,Organic Compost,Trichoderma,Loamy Soil,5-10 days
+Corn,Germination,20-30°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Corn,Vegetative,24-35°C,High,NPK Fertilizer,Chlorpyrifos,Loamy Soil,30-50 days
+Corn,Flowering,22-32°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Corn,Harvesting,20-30°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-120 days
+
+Wheat,Seed,10-20°C,Low,Organic Compost,Trichoderma,Clay Loam Soil,7-12 days
+Wheat,Germination,12-22°C,Moderate,Phosphorus Fertilizer,Neem Oil,Clay Loam Soil,10-18 days
+Wheat,Vegetative,15-25°C,Moderate,Nitrogen Fertilizer,Chlorpyrifos,Clay Loam Soil,40-60 days
+Wheat,Flowering,18-28°C,Moderate,Potassium Fertilizer,Spinosad,Clay Loam Soil,25-35 days
+Wheat,Harvesting,20-30°C,Low,Organic Compost,Neem Oil,Clay Loam Soil,110-140 days
+
+Rice,Seed,20-30°C,High,Organic Compost,Trichoderma,Clay Soil,7-14 days
+Rice,Germination,22-32°C,High,Nitrogen Fertilizer,Neem Oil,Clay Soil,10-20 days
+Rice,Vegetative,25-35°C,High,Urea,Chlorpyrifos,Clay Soil,40-60 days
+Rice,Flowering,24-30°C,Moderate,Potassium Fertilizer,Spinosad,Clay Soil,25-35 days
+Rice,Harvesting,22-30°C,Low,Organic Compost,Neem Oil,Clay Soil,120-150 days
+
+Barley,Seed,10-18°C,Low,Organic Compost,Trichoderma,Loamy Soil,7-12 days
+Barley,Germination,12-22°C,Moderate,Phosphorus Fertilizer,Neem Oil,Loamy Soil,10-18 days
+Barley,Vegetative,15-25°C,Moderate,Nitrogen Fertilizer,Chlorpyrifos,Loamy Soil,30-45 days
+Barley,Flowering,18-28°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Barley,Harvesting,20-28°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-120 days
+
+Millet,Seed,25-35°C,Low,Organic Compost,Trichoderma,Sandy Loam Soil,5-10 days
+Millet,Germination,27-37°C,Moderate,Nitrogen Fertilizer,Neem Oil,Sandy Loam Soil,10-15 days
+Millet,Vegetative,30-40°C,Low,NPK Fertilizer,Chlorpyrifos,Sandy Loam Soil,25-40 days
+Millet,Flowering,28-38°C,Low,Potassium Fertilizer,Spinosad,Sandy Loam Soil,15-25 days
+Millet,Harvesting,25-35°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,70-90 days
+
+Sorghum,Seed,25-35°C,Low,Organic Compost,Trichoderma,Loamy Soil,5-10 days
+Sorghum,Germination,27-37°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Sorghum,Vegetative,30-40°C,Low,NPK Fertilizer,Chlorpyrifos,Loamy Soil,30-45 days
+Sorghum,Flowering,28-38°C,Low,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Sorghum,Harvesting,25-35°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-120 days
+
+Soybean,Seed,20-30°C,Low,Organic Compost,Trichoderma,Loamy Soil,5-10 days
+Soybean,Germination,22-32°C,Moderate,Phosphorus Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Soybean,Vegetative,25-35°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,30-45 days
+Soybean,Flowering,24-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Soybean,Harvesting,22-30°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-120 days
+
+Groundnut,Seed,22-30°C,Low,Organic Compost,Trichoderma,Sandy Loam Soil,7-12 days
+Groundnut,Germination,24-32°C,Moderate,Phosphorus Fertilizer,Neem Oil,Sandy Loam Soil,10-18 days
+Groundnut,Vegetative,25-35°C,Moderate,NPK Fertilizer,Chlorpyrifos,Sandy Loam Soil,30-45 days
+Groundnut,Flowering,24-30°C,Moderate,Calcium Fertilizer,Spinosad,Sandy Loam Soil,20-30 days
+Groundnut,Harvesting,22-30°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,100-140 days
+
+Mustard,Seed,10-20°C,Low,Organic Compost,Trichoderma,Loamy Soil,5-10 days
+Mustard,Germination,12-22°C,Moderate,Phosphorus Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Mustard,Vegetative,15-25°C,Moderate,Nitrogen Fertilizer,Chlorpyrifos,Loamy Soil,30-40 days
+Mustard,Flowering,18-28°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Mustard,Harvesting,20-28°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-110 days
+
+Sunflower,Seed,20-30°C,Low,Organic Compost,Trichoderma,Loamy Soil,5-10 days
+Sunflower,Germination,22-32°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Sunflower,Vegetative,25-35°C,Moderate,NPK Fertilizer,Chlorpyrifos,Loamy Soil,30-45 days
+Sunflower,Flowering,24-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Sunflower,Harvesting,22-30°C,Low,Organic Compost,Neem Oil,Loamy Soil,90-120 days
+
+Cotton,Seed,25-35°C,Low,Organic Compost,Trichoderma,Black Soil,7-12 days
+Cotton,Germination,27-37°C,Moderate,Nitrogen Fertilizer,Neem Oil,Black Soil,10-18 days
+Cotton,Vegetative,30-40°C,Moderate,NPK Fertilizer,Imidacloprid,Black Soil,40-60 days
+Cotton,Flowering,28-38°C,Moderate,Potassium Fertilizer,Spinosad,Black Soil,30-40 days
+Cotton,Harvesting,25-35°C,Low,Organic Compost,Neem Oil,Black Soil,150-180 days
+
+Sugarcane,Seed,25-35°C,High,Organic Compost,Trichoderma,Loamy Soil,10-20 days
+Sugarcane,Germination,27-37°C,High,Nitrogen Fertilizer,Neem Oil,Loamy Soil,20-30 days
+Sugarcane,Vegetative,30-40°C,High,Urea,Chlorpyrifos,Loamy Soil,120-180 days
+Sugarcane,Flowering,28-38°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,60-90 days
+Sugarcane,Harvesting,25-35°C,Low,Organic Compost,Neem Oil,Loamy Soil,300-365 days
+
+Tea,Seed,18-25°C,Low,Organic Compost,Trichoderma,Acidic Soil,10-15 days
+Tea,Germination,20-28°C,Moderate,Nitrogen Fertilizer,Neem Oil,Acidic Soil,20-30 days
+Tea,Vegetative,22-30°C,High,NPK Fertilizer,Imidacloprid,Acidic Soil,180-365 days
+Tea,Flowering,20-28°C,Moderate,Potassium Fertilizer,Spinosad,Acidic Soil,30-45 days
+Tea,Harvesting,18-26°C,Moderate,Organic Compost,Neem Oil,Acidic Soil,365-730 days
+
+Coffee,Seed,18-24°C,Low,Organic Compost,Trichoderma,Loamy Soil,30-45 days
+Coffee,Germination,20-26°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,45-60 days
+Coffee,Vegetative,22-28°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,365-730 days
+Coffee,Flowering,20-26°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,30-45 days
+Coffee,Harvesting,18-26°C,Low,Organic Compost,Neem Oil,Loamy Soil,730-1095 days
+
+Banana,Seed,25-35°C,High,Organic Compost,Trichoderma,Loamy Soil,10-20 days
+Banana,Germination,27-37°C,High,Nitrogen Fertilizer,Neem Oil,Loamy Soil,20-30 days
+Banana,Vegetative,28-38°C,High,NPK Fertilizer,Imidacloprid,Loamy Soil,150-240 days
+Banana,Flowering,26-34°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,60-90 days
+Banana,Harvesting,25-35°C,Moderate,Organic Compost,Neem Oil,Loamy Soil,300-365 days
+
+Mango,Seed,20-30°C,Low,Organic Compost,Trichoderma,Loamy Soil,15-25 days
+Mango,Germination,22-32°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,25-40 days
+Mango,Vegetative,25-35°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,365-730 days
+Mango,Flowering,20-28°C,Low,Potassium Fertilizer,Spinosad,Loamy Soil,30-45 days
+Mango,Harvesting,25-35°C,Moderate,Organic Compost,Neem Oil,Loamy Soil,730-1460 days
+
+Apple,Seed,5-15°C,Low,Organic Compost,Trichoderma,Loamy Soil,30-45 days
+Apple,Germination,8-18°C,Moderate,Phosphorus Fertilizer,Neem Oil,Loamy Soil,45-60 days
+Apple,Vegetative,10-22°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,365-730 days
+Apple,Flowering,12-20°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,30-45 days
+Apple,Harvesting,15-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,1095-1825 days
+
+Orange,Seed,18-28°C,Low,Organic Compost,Trichoderma,Loamy Soil,20-30 days
+Orange,Germination,20-30°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,30-45 days
+Orange,Vegetative,22-32°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,365-730 days
+Orange,Flowering,20-28°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,30-45 days
+Orange,Harvesting,22-32°C,Low,Organic Compost,Neem Oil,Loamy Soil,730-1095 days
+
+Papaya,Seed,22-32°C,Low,Organic Compost,Trichoderma,Loamy Soil,10-20 days
+Papaya,Germination,24-34°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,20-30 days
+Papaya,Vegetative,25-35°C,High,NPK Fertilizer,Imidacloprid,Loamy Soil,120-180 days
+Papaya,Flowering,24-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,30-45 days
+Papaya,Harvesting,25-35°C,Moderate,Organic Compost,Neem Oil,Loamy Soil,180-300 days
+
+Guava,Seed,20-30°C,Low,Organic Compost,Trichoderma,Loamy Soil,15-25 days
+Guava,Germination,22-32°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,25-40 days
+Guava,Vegetative,25-35°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,365-730 days
+Guava,Flowering,22-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,30-45 days
+Guava,Harvesting,25-35°C,Low,Organic Compost,Neem Oil,Loamy Soil,365-730 days
+
+Pomegranate,Seed,20-30°C,Low,Organic Compost,Trichoderma,Sandy Loam Soil,10-20 days
+Pomegranate,Germination,22-32°C,Moderate,Nitrogen Fertilizer,Neem Oil,Sandy Loam Soil,20-30 days
+Pomegranate,Vegetative,25-35°C,Moderate,NPK Fertilizer,Imidacloprid,Sandy Loam Soil,365-730 days
+Pomegranate,Flowering,22-30°C,Moderate,Potassium Fertilizer,Spinosad,Sandy Loam Soil,30-45 days
+Pomegranate,Harvesting,25-35°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,365-730 days
+
+Strawberry,Seed,10-18°C,Low,Organic Compost,Trichoderma,Loamy Soil,7-12 days
+Strawberry,Germination,12-20°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Strawberry,Vegetative,15-25°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,30-60 days
+Strawberry,Flowering,18-24°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Strawberry,Harvesting,15-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,60-120 days
+
+Watermelon,Seed,22-32°C,Low,Organic Compost,Trichoderma,Sandy Loam Soil,5-10 days
+Watermelon,Germination,24-34°C,Moderate,Nitrogen Fertilizer,Neem Oil,Sandy Loam Soil,10-15 days
+Watermelon,Vegetative,25-35°C,High,NPK Fertilizer,Imidacloprid,Sandy Loam Soil,25-40 days
+Watermelon,Flowering,24-30°C,Moderate,Potassium Fertilizer,Spinosad,Sandy Loam Soil,20-30 days
+Watermelon,Harvesting,22-32°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,70-100 days
+
+Muskmelon,Seed,22-32°C,Low,Organic Compost,Trichoderma,Sandy Loam Soil,5-10 days
+Muskmelon,Germination,24-34°C,Moderate,Nitrogen Fertilizer,Neem Oil,Sandy Loam Soil,10-15 days
+Muskmelon,Vegetative,25-35°C,High,NPK Fertilizer,Imidacloprid,Sandy Loam Soil,25-40 days
+Muskmelon,Flowering,24-30°C,Moderate,Potassium Fertilizer,Spinosad,Sandy Loam Soil,20-30 days
+Muskmelon,Harvesting,22-32°C,Low,Organic Compost,Neem Oil,Sandy Loam Soil,70-100 days
+
+Turmeric,Seed,20-30°C,Moderate,Organic Compost,Trichoderma,Loamy Soil,15-25 days
+Turmeric,Germination,22-32°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,25-40 days
+Turmeric,Vegetative,24-34°C,High,NPK Fertilizer,Imidacloprid,Loamy Soil,120-180 days
+Turmeric,Flowering,22-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,45-60 days
+Turmeric,Harvesting,20-30°C,Low,Organic Compost,Neem Oil,Loamy Soil,240-300 days
+
+Ginger,Seed,20-30°C,Moderate,Organic Compost,Trichoderma,Loamy Soil,15-25 days
+Ginger,Germination,22-32°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,25-40 days
+Ginger,Vegetative,24-34°C,High,NPK Fertilizer,Imidacloprid,Loamy Soil,120-180 days
+Ginger,Flowering,22-30°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,45-60 days
+Ginger,Harvesting,20-30°C,Low,Organic Compost,Neem Oil,Loamy Soil,210-270 days
+
+Coriander,Seed,15-25°C,Low,Organic Compost,Trichoderma,Loamy Soil,5-10 days
+Coriander,Germination,18-28°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Coriander,Vegetative,20-30°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,20-30 days
+Coriander,Flowering,18-26°C,Low,Potassium Fertilizer,Spinosad,Loamy Soil,15-25 days
+Coriander,Harvesting,18-25°C,Low,Organic Compost,Neem Oil,Loamy Soil,30-45 days
+
+Fenugreek,Seed,18-28°C,Low,Organic Compost,Trichoderma,Loamy Soil,5-10 days
+Fenugreek,Germination,20-30°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-15 days
+Fenugreek,Vegetative,22-32°C,Moderate,NPK Fertilizer,Imidacloprid,Loamy Soil,20-30 days
+Fenugreek,Flowering,20-28°C,Low,Potassium Fertilizer,Spinosad,Loamy Soil,15-25 days
+Fenugreek,Harvesting,18-26°C,Low,Organic Compost,Neem Oil,Loamy Soil,30-40 days
+
+Mint,Seed,18-28°C,Low,Organic Compost,Trichoderma,Loamy Soil,7-12 days
+Mint,Germination,20-30°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-18 days
+Mint,Vegetative,22-32°C,High,NPK Fertilizer,Imidacloprid,Loamy Soil,30-45 days
+Mint,Flowering,20-28°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Mint,Harvesting,18-26°C,Moderate,Organic Compost,Neem Oil,Loamy Soil,45-60 days
+
+Basil,Seed,18-28°C,Low,Organic Compost,Trichoderma,Loamy Soil,7-12 days
+Basil,Germination,20-30°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,10-18 days
+Basil,Vegetative,22-32°C,High,NPK Fertilizer,Imidacloprid,Loamy Soil,30-45 days
+Basil,Flowering,20-28°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,20-30 days
+Basil,Harvesting,18-26°C,Moderate,Organic Compost,Neem Oil,Loamy Soil,45-60 days
+
+Lettuce,Seed,10-20°C,Low,Organic Compost,Trichoderma,Loamy Soil,5-8 days
+Lettuce,Germination,12-22°C,Moderate,Nitrogen Fertilizer,Neem Oil,Loamy Soil,8-12 days
+Lettuce,Vegetative,15-25°C,High,Nitrogen Fertilizer,Imidacloprid,Loamy Soil,20-30 days
+Lettuce,Flowering,18-24°C,Moderate,Potassium Fertilizer,Spinosad,Loamy Soil,15-20 days
+Lettuce,Harvesting,15-22°C,Low,Organic Compost,Neem Oil,Loamy Soil,30-45 days
+
+Broccoli,Seed,15-22°C,Low,Organic Compost,Trichoderma,Clay Loam Soil,7-10 days
+Broccoli,Germination,18-24°C,Moderate,Phosphorus Fertilizer,Neem Oil,Clay Loam Soil,10-15 days
+Broccoli,Vegetative,18-26°C,High,Nitrogen Fertilizer,Imidacloprid,Clay Loam Soil,30-45 days
+Broccoli,Flowering,15-22°C,Moderate,Potassium Fertilizer,Spinosad,Clay Loam Soil,20-30 days
+Broccoli,Harvesting,15-22°C,Low,Organic Compost,Neem Oil,Clay Loam Soil,70-120 days
